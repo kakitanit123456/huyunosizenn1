@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>冬の自然探究プロジェクト オリエンテーション</title>
+    <!-- Reveal.js CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/sky.min.css" id="theme">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Base Styles */
+        :root {
+            --main-font: 'Zen Maru Gothic', sans-serif;
+            --accent-color: #ff6b6b;
+            --text-color: #333;
+        }
+        
+        body { font-family: var(--main-font); }
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal p, .reveal li { font-family: var(--main-font); color: var(--text-color); }
+        .reveal h1 { font-size: 2.0em; font-weight: bold; color: #2c3e50; margin-bottom: 10px; }
+        .reveal h2 { font-size: 1.4em; color: #e67e22; border-bottom: 3px dashed #e67e22; display: inline-block; padding-bottom: 5px; margin-bottom: 20px;}
+        
+        /* Slide Background */
+        .reveal .slides section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 20px;
+            height: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Frog Images Styling */
+        .frog-container { display: flex; justify-content: center; align-items: flex-end; gap: 20px; margin-top: 15px; }
+        .frog-img { width: 180px; height: auto; filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.2)); }
+
+        /* Animations */
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-15px); } 100% { transform: translateY(0px); } }
+        .frog-bounce { animation: float 3s ease-in-out infinite; }
+        .frog-delay-1 { animation-delay: 0s; }
+        .frog-delay-2 { animation-delay: 0.5s; }
+        .frog-delay-3 { animation-delay: 1s; }
+
+        /* Custom Components */
+        .box-container { display: flex; justify-content: space-around; margin-top: 20px; }
+        
+        .mystery-box {
+            background: white; border: 3px solid #ddd; border-radius: 15px; padding: 10px; width: 30%; text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .mystery-box.flower { border-color: #ff9ff3; background: #fff0f6; }
+        .mystery-box.water { border-color: #54a0ff; background: #e3f2fd; }
+        .mystery-box.star { border-color: #feca57; background: #fff9e6; }
+        .mystery-box h4 { margin: 5px 0; font-size: 1.1em; }
+
+        .note-comparison { display: flex; gap: 20px; justify-content: center; margin-top: 10px; }
+        .note-card { flex: 1; padding: 15px; border-radius: 15px; color: white; }
+        .note-card h3 { color: white; margin-bottom: 10px; }
+        .shared-note { background: #48dbfb; }
+        .private-note { background: #ff9ff3; }
+
+        .ticket-visual { background: #fff; border: 2px dashed #333; padding: 8px; margin: 3px; display: inline-block; font-size: 0.7em; border-radius: 8px; }
+
+        /* Speech Bubbles */
+        .speech-bubble {
+            position: relative; background: #fff; border: 3px solid #333; border-radius: 15px; padding: 15px;
+            font-size: 0.8em; color: #333; display: inline-block; box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+        }
+        .speech-bubble.left::after {
+            content: ''; position: absolute; left: -12px; top: 50%; transform: translateY(-50%);
+            border-width: 12px 12px 12px 0; border-style: solid; border-color: transparent #333 transparent transparent;
+        }
+        .speech-bubble.top::after {
+            content: ''; position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+            border-width: 0 12px 12px 12px; border-style: solid; border-color: transparent transparent #333 transparent;
+        }
+
+        .img-fallback { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 120px; height: 120px; background: #eee; border-radius: 50%; font-size: 3em; }
+    </style>
+</head>
+<body>
+
+<div class="reveal">
+    <div class="slides">
+
+        <!-- Slide 1: Title -->
+        <section data-background-gradient="linear-gradient(to bottom, #87CEEB, #ffffff)">
+            <h4>4年「冬の星」「冬と生き物」「水のゆくえ」「生き物の1年」</h4>
+            <h1>冬の自然探究プロジェクト</h1>
+            <h3>〜3つの謎を解き明かせ〜</h3>
+            
+            <div class="frog-container">
+                <div class="frog-wrapper"><img src="https://drive.google.com/thumbnail?id=184BJjKuRTl0NhXt_xkmPjsF1yyW7x6US&sz=w1000" class="frog-img frog-bounce frog-delay-1" alt="花カエル"><div class="img-fallback" style="display:none">🌸</div></div>
+                <div class="frog-wrapper"><img src="https://drive.google.com/thumbnail?id=1_bGxn6QEG9ArcREiyPXktj1nMNEXh4B3&sz=w1000" class="frog-img frog-bounce frog-delay-2" alt="水カエル"><div class="img-fallback" style="display:none">💧</div></div>
+                <div class="frog-wrapper"><img src="https://drive.google.com/thumbnail?id=14IzGHxy-kmIRwsKzwzOoYpjr9H9A81tb&sz=w1000" class="frog-img frog-bounce frog-delay-3" alt="星カエル"><div class="img-fallback" style="display:none">⭐</div></div>
+            </div>
+            
+            <div class="fragment" style="margin-top: 20px; font-weight: bold; color: white; background: #333; padding: 10px 20px; border-radius: 10px; border: 3px solid #ff9f43; display: inline-block;">
+                先生が教えるんじゃない。<br>君たちのチームで謎を解くんだ！
+            </div>
+        </section>
+
+        <!-- Slide 2: The 3 Mysteries -->
+        <section>
+            <h2>君たちが挑む「3つの謎」</h2>
+            <div class="box-container">
+                <div class="mystery-box flower fragment fade-up">
+                    <img src="https://drive.google.com/thumbnail?id=184BJjKuRTl0NhXt_xkmPjsF1yyW7x6US&sz=w1000" class="frog-img" style="width:100px">
+                    <h4>① 生き物の謎</h4>
+                    <p style="font-size: 0.6em; text-align: left;">ヘチマやサクラは寒さの中でどうしてる？<br>死んでしまったの？</p>
+                </div>
+                <div class="mystery-box water fragment fade-up">
+                    <img src="https://drive.google.com/thumbnail?id=1_bGxn6QEG9ArcREiyPXktj1nMNEXh4B3&sz=w1000" class="frog-img" style="width:100px">
+                    <h4>② 水の謎</h4>
+                    <p style="font-size: 0.6em; text-align: left;">コップの水はどこへ消えた？<br>氷水の汗はどこから来た？</p>
+                </div>
+                <div class="mystery-box star fragment fade-up">
+                    <img src="https://drive.google.com/thumbnail?id=14IzGHxy-kmIRwsKzwzOoYpjr9H9A81tb&sz=w1000" class="frog-img" style="width:100px">
+                    <h4>③ 星の謎</h4>
+                    <p style="font-size: 0.6em; text-align: left;">冬の夜空に輝く「オリオン」と「三角形」の正体は？</p>
+                </div>
+            </div>
+            <div class="fragment" style="margin-top:20px; font-size: 0.9em; background: #333; color: white; padding: 10px; border-radius: 5px; display: inline-block;">
+                MISSION：12時間目の発表会までに、すべての謎を解明せよ！
+            </div>
+        </section>
+
+        <!-- Slide 3: Rules -->
+        <section>
+            <h2>今回は「自由進度学習」だ！</h2>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 30px; margin-top: 30px;">
+                <div class="fragment fade-in">
+                    <div style="font-size: 2.5em;">⏱️</div>
+                    <p style="font-size: 0.8em;"><b>いつやるか</b><br>チームで決める</p>
+                </div>
+                <div class="fragment fade-in">
+                    <div style="font-size: 2.5em;">🤝</div>
+                    <p style="font-size: 0.8em;"><b>誰とやるか</b><br>最高の相棒と</p>
+                </div>
+                <div class="fragment fade-in">
+                    <div style="font-size: 2.5em;">🏫</div>
+                    <p style="font-size: 0.8em;"><b>どこでやるか</b><br>教室・ベランダOK</p>
+                </div>
+            </div>
+            <div class="fragment" style="background: #f1c40f; color: #333; padding: 10px; border-radius: 10px; margin-top: 20px;">
+                <span style="font-size: 1.2em;">🔑</span> 先生が決めるんじゃない。君たちが「計画」を立てるんだ。
+            </div>
+        </section>
+        
+        <!-- Slide 4: Routine -->
+        <section>
+            <h2>授業の進め方（ルーティン）</h2>
+            <div style="display: flex; justify-content: center; align-items: stretch; gap: 10px; margin-top: 20px;">
+                <div class="fragment fade-in" style="flex: 1; background: white; border: 3px solid #ff9f43; border-radius: 10px; padding: 10px;">
+                    <div style="font-size:1.5em; font-weight:bold; color:#d35400;">5分</div>
+                    <div style="font-size:0.8em;">めあてを書く</div>
+                </div>
+                <div style="align-self: center;">➡</div>
+                <div class="fragment fade-in" style="flex: 1.5; background: white; border: 3px solid #48dbfb; border-radius: 10px; padding: 10px;">
+                    <div style="font-size:1.5em; font-weight:bold; color:#0c5460;">35分</div>
+                    <div style="font-size:0.8em;">チームで探究<br>（実験・観察・まとめ）</div>
+                </div>
+                <div style="align-self: center;">➡</div>
+                <div class="fragment fade-in" style="flex: 1; background: white; border: 3px solid #ff6b6b; border-radius: 10px; padding: 10px;">
+                    <div style="font-size:1.5em; font-weight:bold; color:#c0392b;">5分</div>
+                    <div style="font-size:0.8em;">ロイロノートで<br>ふりかえり</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Two Notebooks -->
+        <section>
+            <h2>最強の武器「2つのノート」</h2>
+            <p style="font-size: 0.9em;">タブレットの中のノートを使い分けろ！</p>
+            
+            <div class="note-comparison">
+                <div class="note-card shared-note fragment slide-left">
+                    <h3>🤝 共有ノート</h3>
+                    <p><b>チームの「作戦基地」</b></p>
+                    <ul style="font-size: 0.7em; text-align: left; padding-left: 15px;">
+                        <li>みんなで編集できる！</li>
+                        <li>実験の写真や計画表はここ。</li>
+                        <li>相談メモもここに書く。</li>
+                    </ul>
+                </div>
+                
+                <div style="align-self: center; font-size: 1.5em;" class="fragment">VS</div>
+
+                <div class="note-card private-note fragment slide-right">
+                    <h3>👤 個人ノート</h3>
+                    <p><b>自分だけの「成績表」</b></p>
+                    <ul style="font-size: 0.7em; text-align: left; padding-left: 15px;">
+                        <li>自分しか書けない。</li>
+                        <li>「わかったこと」「考え（考察）」はここ。</li>
+                        <li><b>先生はここを見て成績をつけます！</b></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="fragment" style="color: #e74c3c; font-weight: bold; margin-top: 15px; font-size: 0.9em; background: #ffeaa7; display: inline-block; padding: 5px 15px; border-radius: 10px;">
+                写真はシェアしてOK！でも「考え」はコピペ禁止！
+            </p>
+        </section>
+
+        <!-- Slide 6: The Plan Puzzle -->
+        <section>
+            <h2>計画パズルを完成させろ</h2>
+            <p style="font-size: 0.7em;">ミッション・チケットを空いている時間に配置しよう</p>
+            
+            <div style="display:flex; justify-content: center; align-items: flex-start; gap: 15px; margin-top: 10px;">
+                <div style="width: 45%; text-align: right;" class="fragment">
+                    <h5 style="color:blue; font-size: 0.8em;">★動かせない時間</h5>
+                    <ul style="list-style: none; font-size: 0.6em;">
+                        <li style="padding:4px; border:1px solid #ccc; background:#eee; margin:2px;">2時間目：冬の星（一斉）</li>
+                        <li style="padding:4px; border:1px solid #ccc; background:#eee; margin:2px;">6時間目：冬の自然SP</li>
+                        <li style="padding:4px; border:1px solid #ccc; background:#eee; margin:2px;">12時間目：発表会</li>
+                    </ul>
+                </div>
+                <div style="font-size: 1.5em; align-self: center;">➕</div>
+                <div style="width: 45%; text-align: left;" class="fragment">
+                    <h5 style="color:green; font-size: 0.8em;">◆自由チケット</h5>
+                    <div class="ticket-visual">①ヘチマ観察</div>
+                    <div class="ticket-visual">②まとめ作戦</div>
+                    <div class="ticket-visual">③まとめ制作</div>
+                    <div class="ticket-visual">④水の実験</div>
+                    <div class="ticket-visual">⑤仕上げ</div>
+                </div>
+            </div>
+            
+            <div class="fragment" style="margin-top: 20px; display: flex; align-items: center; justify-content: center; gap: 20px;">
+                <img src="https://drive.google.com/thumbnail?id=1_bGxn6QEG9ArcREiyPXktj1nMNEXh4B3&sz=w1000" style="width: 70px;" class="frog-bounce">
+                <div class="speech-bubble left">
+                    「実験を先にする？」「まとめからやる？」<br>チームで話し合って決めよう！
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Team Formation -->
+        <section>
+            <h2>チーム結成の条件</h2>
+            <h4 style="color: #e74c3c; margin-bottom: 20px;">ただの仲良しはNG！</h4>
+            <ul style="margin-top: 10px; font-size: 0.9em;">
+                <li class="fragment"><b>条件①：</b> <span style="color:#d35400;">2人・2人・3人</span> の3チーム</li>
+                <li class="fragment"><b>条件②：</b> お互いの<span style="color:#d35400;">「得意」</span>を生かす</li>
+                <li class="fragment"><b>条件③：</b> 最後まで助け合う<span style="color:#d35400;">責任</span>を持つ</li>
+            </ul>
+
+            <div class="fragment" style="margin-top: 25px; display: flex; align-items: center; justify-content: center; gap: 20px;">
+                <img src="https://drive.google.com/thumbnail?id=184BJjKuRTl0NhXt_xkmPjsF1yyW7x6US&sz=w1000" style="width: 100px;" class="frog-bounce">
+                <div class="speech-bubble left" style="background: #fff0f6; border: 2px solid #e91e63;">
+                    「仕事ができる」<br>最高のビジネスパートナーを探そう！
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: ToDo List -->
+        <section>
+            <h2>今日のToDoリスト</h2>
+            <p style="font-size: 0.9em;">さあ、プロジェクト始動だ！</p>
+            <ol style="width: 85%; margin: auto; font-size: 1.0em; margin-top: 20px;">
+                <li class="fragment highlight-current-blue" style="margin-bottom: 10px;"><b>パートナー探し</b><br><span style="font-size:0.7em">チームを決めて先生に報告（3分）</span></li>
+                <li class="fragment highlight-current-blue" style="margin-bottom: 10px;"><b>作戦タイム</b><br><span style="font-size:0.7em">共有ノートでチケットを並べて計画を作る（15分）</span></li>
+                <li class="fragment highlight-current-blue" style="margin-bottom: 10px;"><b>セットアップ</b><br><span style="font-size:0.7em">コップに水を入れて、スタートラインを引く（5分）</span></li>
+                <li class="fragment highlight-current-blue" style="margin-bottom: 10px;"><b>（余裕があれば）</b><br><span style="font-size:0.7em">ベランダのヘチマを見に行く！</span></li>
+            </ol>
+        </section>
+
+        <!-- Slide 9: Closing -->
+        <section data-background-gradient="linear-gradient(to top, #a18cd1 0%, #fbc2eb 100%)">
+            <h1>目指せ、<br>冬の科学マスター！</h1>
+            <div class="frog-container" style="margin-top: 40px;">
+                <img src="https://drive.google.com/thumbnail?id=184BJjKuRTl0NhXt_xkmPjsF1yyW7x6US&sz=w1000" class="frog-img frog-bounce frog-delay-1" style="width:150px;">
+                <img src="https://drive.google.com/thumbnail?id=1_bGxn6QEG9ArcREiyPXktj1nMNEXh4B3&sz=w1000" class="frog-img frog-bounce frog-delay-2" style="width:150px;">
+                <img src="https://drive.google.com/thumbnail?id=14IzGHxy-kmIRwsKzwzOoYpjr9H9A81tb&sz=w1000" class="frog-img frog-bounce frog-delay-3" style="width:150px;">
+            </div>
+            
+            <div class="fragment fade-up" style="margin-top: 30px;">
+                <div class="speech-bubble top" style="font-size: 1.5em; border: 3px solid #f1c40f;">
+                    応援してるよ！
+                </div>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+<script>
+    // Reveal.jsの初期化設定（画面サイズ調整機能付き）
+    Reveal.initialize({
+        controls: true, progress: true, center: true, hash: false, history: false,
+        transition: 'convex', backgroundTransition: 'zoom',
+        width: 960, height: 700, margin: 0.04, minScale: 0.2, maxScale: 2.0
+    });
+</script>
+
+</body>
+</html>
